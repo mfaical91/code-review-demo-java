@@ -54,7 +54,7 @@ public class UserController {
     }
 
     @GetMapping("/alls")
-    public List<User> getAllUserss() {
+    public List<User> getAllUsersz() {
         return userRepository.findAll();
     }
 

@@ -47,14 +47,10 @@ public class UserController {
         return userRepository.findByEmailIgnoreCase(email);
     }
 
-
-
-
-    @GetMapping("/search-saffhjjhe")
+    @GetMapping("/search-safe3")
     public List<User> searchUsersSafe3(@RequestParam String email) {
         return userRepository.findByEmailIgnoreCase(email);
     }
-
 
 
 }

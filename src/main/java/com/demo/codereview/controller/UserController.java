@@ -50,11 +50,6 @@ public class UserController {
 
 
 
-    @GetMapping("/search-saffhjjhe")
-    public List<User> searchUsersSafe3(@RequestParam String email) {
-        return userRepository.findByEmailIgnoreCase(email);
-    }
-
 
 
 }

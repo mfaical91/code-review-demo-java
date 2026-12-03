@@ -49,6 +49,11 @@ public class UserController {
 
 
 
+    @GetMapping("/search-msafe")
+    public List<User> seuarchUsersSafe(@RequestParam String email) {
+        return userRepository.findByEmailIgnoreCase(email);
+    }
+
 
 
 

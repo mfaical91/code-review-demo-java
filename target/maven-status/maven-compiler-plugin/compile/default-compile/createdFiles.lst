@@ -1,0 +1,6 @@
+com\demo\codereview\CodeReviewDemoApplication.class
+com\demo\codereview\repository\UserRepository.class
+com\demo\codereview\model\User.class
+com\demo\codereview\controller\UserController.class
+com\demo\codereview\repository\UserRepositoryCustomImpl.class
+com\demo\codereview\repository\UserRepositoryCustom.class
